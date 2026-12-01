@@ -22,14 +22,14 @@ All times are local time in Bali (UTC+8, same as Beijing time).
 | Sat, Dec 12 | 09:15–09:30 | PC Chair Opening |
 | Sat, Dec 12 | 09:30–10:15 | Keynote 1: Prof. Felix Wolf — Rewiring the Human Brain: On the Fabric of Associative Thinking (TU Darmstadt) |
 | Sat, Dec 12 | 10:15–10:45 | Coffee Break |
-| Sat, Dec 12 | 10:45–11:30 | Keynote 2: Prof. Xueyan Tang (NTU) |
+| Sat, Dec 12 | 10:45–11:30 | Keynote 2: Prof. Xueyan Tang — Learning-Augmented Resource Management in Computer Systems (NTU) |
 | Sat, Dec 12 | 11:30–13:00 | Lunch |
 | Sat, Dec 12 | 13:00–14:30 | Technical Sessions [S1](#s1)–[S2](#s2)–[S3](#s3) (parallel) |
 | Sat, Dec 12 | 14:30–15:00 | Coffee Break |
 | Sat, Dec 12 | 15:00–16:30 | Technical Sessions [S4](#s4)–[S5](#s5)–[S6](#s6) (parallel) |
 | Sat, Dec 12 | 16:30–17:00 | Coffee Break |
 | Sat, Dec 12 | 17:00–18:30 | Technical Sessions [S7](#s7)–[S8](#s8)–[S9](#s9) (parallel) |
-| Sat, Dec 12 | 19:00–21:00 | NPC 2026 Conference Banquet & Best Paper Awards |
+| Sat, Dec 12 | 19:00–21:00 | NPC 2026 Conference Banquet & Awards Ceremony (Best Paper Award and Other Conference Awards) |
 | Sun, Dec 13 | 08:30–10:00 | Technical Sessions [S10](#s10)–[S11](#s11)–[S12](#s12) (parallel) |
 | Sun, Dec 13 | 10:00–10:30 | Coffee Break |
 | Sun, Dec 13 | 10:30–12:00 | Technical Sessions [S13](#s13)–[S14](#s14)–[S15](#s15) (parallel) |
@@ -66,7 +66,7 @@ All times are local time in Bali (UTC+8, same as Beijing time).
 | 15:00–16:30 | Technical Sessions [S4](#s4)–[S5](#s5)–[S6](#s6) (parallel) | Rooms A, B & C |
 | 16:30–17:00 | Coffee Break | Foyer |
 | 17:00–18:30 | Technical Sessions [S7](#s7)–[S8](#s8)–[S9](#s9) (parallel) | Rooms A, B & C |
-| 19:00–21:00 | **NPC 2026 Conference Banquet & Best Paper Awards** | Venue (TBD) |
+| 19:00–21:00 | **NPC 2026 Conference Banquet & Awards Ceremony** — Presentation of the Best Paper Award and other conference awards | Venue (TBD) |
 
 ### Sunday, December 13 — Technical Sessions & Post-conference Meetings
 

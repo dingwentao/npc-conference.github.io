@@ -18,11 +18,11 @@ All times are local time in Bali (UTC+8, same as Beijing time).
 | Fri, Dec 11 | 15:00–15:30 | Coffee Break |
 | Fri, Dec 11 | 15:30–17:30 | NPC 2026 Poster Session |
 | Fri, Dec 11 | 18:30–20:30 | NPC 2026 Welcome Dinner |
-| Sat, Dec 12 | 09:00–09:15 | General Chair Opening |
-| Sat, Dec 12 | 09:15–09:30 | PC Chair Opening |
-| Sat, Dec 12 | 09:30–10:15 | Keynote 1: Prof. Felix Wolf — Rewiring the Human Brain: On the Fabric of Associative Thinking (TU Darmstadt) |
+| Sat, Dec 12 | 09:00–09:15 | Opening Remarks by Academician Hong Mei (Host: Prof. Hai Jin) |
+| Sat, Dec 12 | 09:15–09:30 | PC Chair Opening (Prof. Dingwen Tao & Prof. Lin Gan) |
+| Sat, Dec 12 | 09:30–10:15 | Keynote 1: Prof. Felix Wolf — Rewiring the Human Brain: On the Fabric of Associative Thinking (TU Darmstadt); Host: Prof. Jidong Zhai |
 | Sat, Dec 12 | 10:15–10:45 | Coffee Break |
-| Sat, Dec 12 | 10:45–11:30 | Keynote 2: Prof. Xueyan Tang — Learning-Augmented Resource Management in Computer Systems (NTU) |
+| Sat, Dec 12 | 10:45–11:30 | Keynote 2: Prof. Xueyan Tang — Learning-Augmented Resource Management in Computer Systems (NTU); Host: Prof. Jidong Zhai |
 | Sat, Dec 12 | 11:30–13:00 | Lunch |
 | Sat, Dec 12 | 13:00–14:30 | Technical Sessions [S1](#s1)–[S2](#s2)–[S3](#s3) (parallel) |
 | Sat, Dec 12 | 14:30–15:00 | Coffee Break |
@@ -55,11 +55,11 @@ All times are local time in Bali (UTC+8, same as Beijing time).
 
 | Time | Event | Location |
 |---|---|---|
-| 09:00–09:15 | General Chair Opening | Main Hall |
-| 09:15–09:30 | PC Chair Opening | Main Hall |
-| 09:30–10:15 | **Keynote 1: Prof. Felix Wolf** — *Rewiring the Human Brain: On the Fabric of Associative Thinking* (TU Darmstadt) | Main Hall |
+| 09:00–09:15 | **Opening Remarks by Academician Hong Mei** — Host: Prof. Hai Jin | Main Hall |
+| 09:15–09:30 | **PC Chair Opening** — Prof. Dingwen Tao & Prof. Lin Gan | Main Hall |
+| 09:30–10:15 | **Keynote 1: Prof. Felix Wolf** — *Rewiring the Human Brain: On the Fabric of Associative Thinking* (TU Darmstadt); Host: Prof. Jidong Zhai | Main Hall |
 | 10:15–10:45 | Coffee Break | Foyer |
-| 10:45–11:30 | **Keynote 2: Prof. Xueyan Tang** — *Learning-Augmented Resource Management in Computer Systems* (NTU) | Main Hall |
+| 10:45–11:30 | **Keynote 2: Prof. Xueyan Tang** — *Learning-Augmented Resource Management in Computer Systems* (NTU); Host: Prof. Jidong Zhai | Main Hall |
 | 11:30–13:00 | Lunch | — |
 | 13:00–14:30 | Technical Sessions [S1](#s1)–[S2](#s2)–[S3](#s3) (parallel) | Rooms A, B & C |
 | 14:30–15:00 | Coffee Break | Foyer |
